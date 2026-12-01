@@ -39,7 +39,6 @@ class InstallEntry(object):
         self.need_strip = need_strip
 
 
-MINGW = 'local:' + THIS_DIR + '/../../prebuilts/gcc/linux-x86/host/x86_64-w64-mingw32-4.8/x86_64-w64-mingw32/'
 bin_install_list = [
     # simpleperf on device.
     InstallEntry('simpleperf_linux_arm64-trunk_staging',
@@ -85,10 +84,6 @@ bin_install_list = [
     InstallEntry('simpleperf_linux_arm64-trunk_staging',
                  'simpleperf/windows/x86_64/libsimpleperf_report.dll',
                  'windows/x86_64/libsimpleperf_report.dll', True),
-
-    # libwinpthread-1.dll on windows host
-    InstallEntry(MINGW + '/bin/libwinpthread-1.dll', 'libwinpthread-1.dll',
-                 'windows/x86_64/libwinpthread-1.dll', False),
 ]
 
 script_install_entry = InstallEntry(
