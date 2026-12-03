@@ -84,6 +84,11 @@ bin_install_list = [
     InstallEntry('simpleperf_linux_arm64-trunk_staging',
                  'simpleperf/windows/x86_64/libsimpleperf_report.dll',
                  'windows/x86_64/libsimpleperf_report.dll', True),
+
+    # libc_musl.so for targets built against musl
+    InstallEntry('simpleperf_host_linux_arm64-trunk_staging',
+                 'linux_musl/arm64/libc_musl.so',
+                 'linux/arm64/libc_musl.so', True),
 ]
 
 script_install_entry = InstallEntry(
